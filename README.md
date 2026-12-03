@@ -194,7 +194,7 @@ Breaking each sprint into daily cards made the work easier to track. Every card 
 
 I learned that a sprint backlog is a commitment to a realistic amount of work, not a wish list. Choosing items from the product backlog meant deciding what the team could genuinely finish in the time available. A challenge was estimating how long tasks would take, because some depended on other team members completing their part first.
 
-In future projects, I would run a short sprint review and retrospective at the end of each sprint to record what went well, what slowed us down and what to change next time. I would also move cards across the board more consistently so the board always shows the true state of the work. The sprint backlog connects directly to the logbook, where we recorded our daily progress and blockers..
+In future projects, I would run a short sprint review and retrospective at the end of each sprint to record what went well, what slowed us down and what to change next time. I would also move cards across the board more consistently so the board always shows the true state of the work. The sprint backlog connects directly to the logbook, where we recorded our daily progress and blockers.
 
 # 5.Agile Logbook
 
