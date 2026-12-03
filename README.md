@@ -104,7 +104,7 @@ For Tech Empower Labs, the team charter establishes how members contribute to th
 ## Reflection
 The Agile Team Charter was the starting point for our Tech Empower Labs project. It set out our shared purpose, our roles and responsibilities, and the working agreements we would follow. Writing it showed me that a team needs to agree on how it will work before it begins the actual work. Without that agreement, each member would have worked from their own assumptions about who does what and how often we communicate.
 
-As Product Owner and Team Leader, I learned that leadership in an Agile team is less about giving instructions and more about keeping everyone aligned. The charter gave us something to point back to when questions came up about responsibilities or expectations. It also made each team member’s role visible, which helped everyone understand how their contribution fitted into the bigger picture of providing digital learning support to schools.
+As the Project Manager and Team Lead, I learned that leadership in an Agile team involves keeping everyone organised, communicating with team members and making sure that work is progressing. I had to coordinate activities, monitor progress and help the team stay focused on our project goals. The charter helped me understand the importance of having clear responsibilities and making sure that every team member understands their contribution.
 
 One challenge was balancing a clear structure with flexibility. A charter that is too rigid can feel like a set of rules, while one that is too vague does not help anyone. I learned that a good charter is a living agreement that the team can revisit and adjust as the project develops.
 
