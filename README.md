@@ -268,4 +268,3 @@ I learned that blockers should be recorded as soon as they appear, not after the
 A challenge was keeping the entries consistent and specific. A line such as “no problems” tells a reader very little, so in future I would add more detail about what was done and how it was verified. I would also update the logbook every day instead of catching up later, and review it with the team each week. The logbook ties the other four sections together. It records how the charter, user stories, backlog and sprints worked in practice.
 
 
-The team used an Agile Scrum approach to plan work, assign tasks, track progress, and review completed activities. Trello was used to organise project tasks and sprint. [Trello link]([evidence/agile-logbook.md](https://trello.com/b/NqVLW18P/tech-empower3))
